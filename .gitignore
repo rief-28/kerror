@@ -1,0 +1,29 @@
+# Dependensi
+node_modules/
+
+# Hasil build & kompilasi
+dist/
+*.tsbuildinfo
+
+# Environment & kredensial lokal
+.env
+.env.*
+*.pem
+*.key
+
+# Log & cache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.eslintcache
+
+# Hasil pengujian (Vitest)
+coverage/
+
+# File sistem & editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/'nPLANNING.md

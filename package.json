@@ -1,0 +1,44 @@
+{
+  "name": "kerror",
+  "version": "1.0.0",
+  "description": "KenapaError CLI — Penjelas error terminal berbasis Google Gemini AI yang ramah pemula",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "kerror": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsup src/index.ts --format esm",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "cli",
+    "error",
+    "debugging",
+    "gemini",
+    "ai",
+    "terminal",
+    "developer-tools",
+    "indonesia"
+  ],
+  "author": "rief-28",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rief-28/kerror.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rief-28/kerror/issues"
+  },
+  "homepage": "https://github.com/rief-28/kerror#readme",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -26,4 +26,6 @@ coverage/
 Thumbs.db
 .vscode/*
 !.vscode/extensions.json
-.idea/'nPLANNING.md
+.idea/
+
+PLANNING.md
